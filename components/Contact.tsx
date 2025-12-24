@@ -79,7 +79,7 @@ const Contact: React.FC = () => {
                 </div>
                 <div>
                   <p className="text-sm text-gray-400">Visit Us</p>
-                  <p className="font-medium">Chennai, Tamil Nadu, India</p>
+                  <p className="font-medium">ESEC Innovation and Incubation Center</p>
                 </div>
               </div>
             </div>
